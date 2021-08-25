@@ -6,10 +6,19 @@ In this project you will write a program using [code.org game lab](https://code.
 
 Samples of Student Work
 -----------------------
+[Lucas](https://studio.code.org/projects/gamelab/lD9SIq-dshOFGVxa_beiffKtxahZiIqOQwRznODrrpw)   
+[Tania](https://studio.code.org/projects/gamelab/NLFhzGRjo48683pkFct9cjF0KFdcynqfRDxhmAbI-L4)   
+[Breanna](https://studio.code.org/projects/gamelab/s6MbYyEo1Y6juLs6de7pBps2z6XO-C0Fn58tLAf2Khs)   
+[Douglas](https://studio.code.org/projects/gamelab/QP145pJT9U_9d5fZHnJXf9pJ8ceK7L7h8AoH37_9vJA)   
+[Omara](https://studio.code.org/projects/gamelab/DwTW85dU1yslQMs9OhLaP91mBH5tWCLKHA-q03_FvvU)   
+[Jiana](https://studio.code.org/projects/gamelab/vXkjTiQGTOewIDHGUUyVdhuw5Sw5FraZUv4SBzCzOg8)   
+[Amy](https://studio.code.org/projects/gamelab/RyFZupnCX8rrK8fdREQil9c9OvHd9KLt3mnZBENfvmU)   
+[Grace](https://studio.code.org/projects/gamelab/_oiLRjcVn-o3DMCuXQRsqYzDw2B8GhxoTYgOXdjKZtc)   
 [Cali](https://studio.code.org/projects/gamelab/4HsMD5UK3mZ2reA_cLNNOaaE2ZqkMCYl4qktMCnSUxM)   
 [Yeshi](https://studio.code.org/projects/gamelab/GZKU6pT9aZHhBf3Ke_TtADbCIR98de5YOHqMMzProec)   
 [Aaron](https://studio.code.org/projects/gamelab/hsZyLvqZJopgexgzdCaYf36VDdu4HL4wvIN1-bI3v-M)   
 [Xander](https://studio.code.org/projects/gamelab/PUQc7IrOAZX8BNeteMj_fn1fGvU8AzrRCQ1gg8dRIYM)   
+[Erick](https://studio.code.org/projects/gamelab/7aNNEZwY4-4o01h3N4dlEHkOlBuccyvl4BZfPbDKxJA)   
 [Brendan](https://studio.code.org/projects/gamelab/31N9Ky3_no2hlVf7hJ3bfeU7npO1o6tZy07-Ajhi6ig)   
 [Miles](https://studio.code.org/projects/gamelab/9xAjbwISdNjIEAu8nJXTbV74IIPtw_Cl5WACT0osYOk)   
 [Kahlo](https://studio.code.org/projects/gamelab/xZb5aYuiNSSZWTy5ekjkSJArEbizQQIwvuhpWakgymU)   
