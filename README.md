@@ -16,6 +16,7 @@ Samples of Student Work
 [Alyssa](https://studio.code.org/projects/gamelab/kMWAgikXeaX48Q52VINXQoyctvmQ1xi5TGg7q_WaaxA)   
 [Alex](https://studio.code.org/projects/gamelab/O2a0tTI4il6KHbzMdoqz4Sy0_6kGz6VZf1jtlC6hDVA)   
 [Calvin](https://studio.code.org/projects/gamelab/TD5mDklTQPt0lGKmkbO6mgPu39-0cyhhfM5RRslyzrg)   
+[Michelle](https://studio.code.org/projects/gamelab/uZG2VIXVOBs-ru2UR1mLCHIMOrnPPF5PCk0IVgbH-jA)   
 [Eden](https://studio.code.org/projects/gamelab/nhTpFQUaU336IkanqEBbUR4p1HTwXD3HlaIiik5kTS8)   
 [Rima](https://studio.code.org/projects/gamelab/rnp9CDp1JquG8Xi_l-D5z-irEHUlcSq2IW9VTqMzCsQ)    
 [Nathan](https://studio.code.org/projects/gamelab/uWRqFw2oqqucvm6MubrKn4rJ6KQOw4akuIesPt5K64I)   
