@@ -7,6 +7,8 @@ In this project you will write a program using [code.org game lab](https://code.
 Samples of Student Work
 -----------------------
 [Pansy](https://studio.code.org/projects/gamelab/tljsWDj4s1BEkt8lifedAOwuxsurCDD8gdh1A4YO5ag)   
+[Alex](https://studio.code.org/projects/gamelab/zwzbc1wQ2LsnjzkCEKRzaAchJYkaayX0N3BQRiXZW9g)   
+[Theo](https://studio.code.org/projects/gamelab/_A6jC24fYZxG3BFSTs-_IYprnyW9aF50XN588AxhWxY)   
 [Evangeline](https://studio.code.org/projects/gamelab/od00LBrgxSpnLtzITJJjzAQklHadkMm76MPsKgkMKAw)   
 [Tennyson](https://studio.code.org/projects/gamelab/CTBZNh7QVFn2eMN3hW46LWbJ5Psf3L__uWkSBK7ANEQ)   
 [Kathleen](https://studio.code.org/projects/gamelab/nmG1vfdmYRfTGuf9g6kuIB-L7BQHrDn0KToS-Qb3HhI)   
@@ -14,6 +16,7 @@ Samples of Student Work
 [Alyssa](https://studio.code.org/projects/gamelab/kMWAgikXeaX48Q52VINXQoyctvmQ1xi5TGg7q_WaaxA)   
 [Alex](https://studio.code.org/projects/gamelab/O2a0tTI4il6KHbzMdoqz4Sy0_6kGz6VZf1jtlC6hDVA)   
 [Calvin](https://studio.code.org/projects/gamelab/TD5mDklTQPt0lGKmkbO6mgPu39-0cyhhfM5RRslyzrg)   
+[Eden](https://studio.code.org/projects/gamelab/nhTpFQUaU336IkanqEBbUR4p1HTwXD3HlaIiik5kTS8)   
 [Rima](https://studio.code.org/projects/gamelab/rnp9CDp1JquG8Xi_l-D5z-irEHUlcSq2IW9VTqMzCsQ)    
 [Nathan](https://studio.code.org/projects/gamelab/uWRqFw2oqqucvm6MubrKn4rJ6KQOw4akuIesPt5K64I)   
 [Samantha](https://studio.code.org/projects/gamelab/r6O_oZuxlP39R0VYVADdkIyu5UeMQUWeyKazjRpP_0Y)   
