@@ -6,6 +6,7 @@ In this project you will write a program using [code.org game lab](https://code.
 
 Samples of Student Work
 -----------------------
+[Yulia](https://studio.code.org/projects/gamelab/P42hlOarDz89Z04btl8kK2rYAsUPRdwUU9d3oH21-i4)   
 [Tiffany](https://studio.code.org/projects/gamelab/XrRn7ElqM_xg9DbvtPA6AIuAgjyhrVQJMdFU5IVboPY)   
 [Alejandro](https://studio.code.org/projects/gamelab/rlspSMEcV1bPN2IslcH6yjQf84QzqSiRyL_etGi5kBg)   
 [Vivian](https://studio.code.org/projects/gamelab/QLfUAkT-QIMb4tYHFXFmQa6Z7b-piKCSBZ7-ZFAvDE0)   
